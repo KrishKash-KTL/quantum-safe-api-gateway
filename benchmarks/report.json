@@ -1,0 +1,343 @@
+{
+  "generated_at": "2026-12-26T17:49:55Z",
+  "samples": [
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.683657887Z",
+      "handshake_latency_ms": 1.908,
+      "server_pk_bytes": 32,
+      "signature_bytes": 72,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 136,
+      "heap_alloc_kb": 682
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.687018566Z",
+      "handshake_latency_ms": 1.771,
+      "server_pk_bytes": 32,
+      "signature_bytes": 72,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 136,
+      "heap_alloc_kb": 757
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.688939798Z",
+      "handshake_latency_ms": 1.023,
+      "server_pk_bytes": 32,
+      "signature_bytes": 72,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 136,
+      "heap_alloc_kb": 830
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.691099315Z",
+      "handshake_latency_ms": 1.19,
+      "server_pk_bytes": 32,
+      "signature_bytes": 71,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 135,
+      "heap_alloc_kb": 864
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.693259343Z",
+      "handshake_latency_ms": 1.198,
+      "server_pk_bytes": 32,
+      "signature_bytes": 71,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 135,
+      "heap_alloc_kb": 889
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.695688963Z",
+      "handshake_latency_ms": 1.523,
+      "server_pk_bytes": 32,
+      "signature_bytes": 71,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 135,
+      "heap_alloc_kb": 916
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.696906482Z",
+      "handshake_latency_ms": 0.723,
+      "server_pk_bytes": 32,
+      "signature_bytes": 71,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 135,
+      "heap_alloc_kb": 942
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.698073835Z",
+      "handshake_latency_ms": 0.687,
+      "server_pk_bytes": 32,
+      "signature_bytes": 70,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 134,
+      "heap_alloc_kb": 967
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.699262398Z",
+      "handshake_latency_ms": 0.671,
+      "server_pk_bytes": 32,
+      "signature_bytes": 71,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 135,
+      "heap_alloc_kb": 993
+    },
+    {
+      "mode": "classical",
+      "timestamp": "2026-12-26T17:49:55.700634423Z",
+      "handshake_latency_ms": 0.739,
+      "server_pk_bytes": 32,
+      "signature_bytes": 71,
+      "client_reply_bytes": 32,
+      "total_handshake_bytes": 135,
+      "heap_alloc_kb": 1020
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.70275522Z",
+      "handshake_latency_ms": 1.565,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3380,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5716,
+      "heap_alloc_kb": 1110
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.704561339Z",
+      "handshake_latency_ms": 1.219,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3380,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5716,
+      "heap_alloc_kb": 1200
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.70662041Z",
+      "handshake_latency_ms": 1.473,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3380,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5716,
+      "heap_alloc_kb": 1290
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.708630002Z",
+      "handshake_latency_ms": 1.486,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3380,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5716,
+      "heap_alloc_kb": 1379
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.710636736Z",
+      "handshake_latency_ms": 1.396,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3380,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5716,
+      "heap_alloc_kb": 1467
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.71267328Z",
+      "handshake_latency_ms": 1.347,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3379,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5715,
+      "heap_alloc_kb": 1555
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.714437242Z",
+      "handshake_latency_ms": 1.272,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3379,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5715,
+      "heap_alloc_kb": 1644
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.716373461Z",
+      "handshake_latency_ms": 1.273,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3379,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5715,
+      "heap_alloc_kb": 1733
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.718081281Z",
+      "handshake_latency_ms": 1.25,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3381,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5717,
+      "heap_alloc_kb": 1825
+    },
+    {
+      "mode": "hybrid",
+      "timestamp": "2026-12-26T17:49:55.719717918Z",
+      "handshake_latency_ms": 1.143,
+      "server_pk_bytes": 1216,
+      "signature_bytes": 3380,
+      "client_reply_bytes": 1120,
+      "total_handshake_bytes": 5716,
+      "heap_alloc_kb": 1913
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.721309453Z",
+      "handshake_latency_ms": 0.983,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 1999
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.722653025Z",
+      "handshake_latency_ms": 0.874,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2085
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.723934312Z",
+      "handshake_latency_ms": 0.784,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2171
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.725548472Z",
+      "handshake_latency_ms": 1.199,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2258
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.727491969Z",
+      "handshake_latency_ms": 1.306,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2344
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.729116369Z",
+      "handshake_latency_ms": 0.987,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2431
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.730363542Z",
+      "handshake_latency_ms": 0.774,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2518
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.732382867Z",
+      "handshake_latency_ms": 1.589,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2605
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.733674804Z",
+      "handshake_latency_ms": 0.835,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2692
+    },
+    {
+      "mode": "full-pqc",
+      "timestamp": "2026-12-26T17:49:55.735106618Z",
+      "handshake_latency_ms": 0.982,
+      "server_pk_bytes": 1184,
+      "signature_bytes": 3309,
+      "client_reply_bytes": 1088,
+      "total_handshake_bytes": 5581,
+      "heap_alloc_kb": 2779
+    }
+  ],
+  "summaries": [
+    {
+      "mode": "classical",
+      "samples": 10,
+      "avg_latency_ms": 1.1433,
+      "min_latency_ms": 0.671,
+      "max_latency_ms": 1.908,
+      "avg_pk_bytes": 32,
+      "avg_sig_bytes": 71,
+      "avg_reply_bytes": 32,
+      "avg_total_bytes": 135,
+      "avg_heap_alloc_kb": 886
+    },
+    {
+      "mode": "hybrid",
+      "samples": 10,
+      "avg_latency_ms": 1.3424,
+      "min_latency_ms": 1.143,
+      "max_latency_ms": 1.565,
+      "avg_pk_bytes": 1216,
+      "avg_sig_bytes": 3379,
+      "avg_reply_bytes": 1120,
+      "avg_total_bytes": 5715,
+      "avg_heap_alloc_kb": 1511
+    },
+    {
+      "mode": "full-pqc",
+      "samples": 10,
+      "avg_latency_ms": 1.0312999999999999,
+      "min_latency_ms": 0.774,
+      "max_latency_ms": 1.589,
+      "avg_pk_bytes": 1184,
+      "avg_sig_bytes": 3309,
+      "avg_reply_bytes": 1088,
+      "avg_total_bytes": 5581,
+      "avg_heap_alloc_kb": 2388
+    }
+  ]
+}

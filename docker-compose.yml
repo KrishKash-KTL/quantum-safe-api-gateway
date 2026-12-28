@@ -1,0 +1,30 @@
+services:
+  backend:
+    build: .
+    command: ["./backend"]
+    environment:
+      - BACKEND_PORT=9090
+    ports:
+      - "9090:9090"
+
+  gateway:
+    build: .
+    command: ["./gateway"]
+    environment:
+      - GATEWAY_PORT=8080
+      - BACKEND_URL=http://backend:9090
+      - DEFAULT_CRYPTO_MODE=hybrid
+      - MIN_CRYPTO_MODE=classical
+    ports:
+      - "8080:8080"
+    depends_on:
+      - backend
+
+  client:
+    build: .
+    command: ["./client", "-url", "http://gateway:8080", "-n", "10", "-out", "/app/benchmarks"]
+    volumes:
+      - ./benchmarks:/app/benchmarks
+    profiles: ["benchmark"]
+    depends_on:
+      - gateway
